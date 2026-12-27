@@ -8,9 +8,8 @@
 <p align="center"><b>I build terminal software that behaves. And looks like it doesn't.</b></p>
 
 <p align="center">
-  <a href="https://github.com/mantantis/iro"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/iro-still.webp"><img src="assets/iro.webp" width="32.6%" alt="IRO. Get in. Cut. Get out."></picture></a>
-  <a href="https://github.com/mantantis/yayx"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/yayx-still.webp"><img src="assets/yayx.webp" width="32.6%" alt="YAYX. yay -Syu, 11 packages, 2 major jumps. Worth watching."></picture></a>
-  <a href="https://ko-fi.com/mausmann"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/coffee-still.webp"><img src="assets/coffee.webp" width="32.6%" alt="End of transmission. The rat is asleep on the keyboard. Insert coffee to continue."></picture></a>
+  <a href="https://github.com/mantantis/iro"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/iro-still.webp"><img src="assets/iro.webp" width="49.4%" alt="IRO. Get in. Cut. Get out."></picture></a>
+  <a href="https://github.com/mantantis/yayx"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/yayx-still.webp"><img src="assets/yayx.webp" width="49.4%" alt="YAYX. yay -Syu, 11 packages, 2 major jumps. Worth watching."></picture></a>
 </p>
 
 <p align="center">
