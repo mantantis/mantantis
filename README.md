@@ -14,8 +14,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-still.webp">
-    <img src="assets/activity.webp" width="100%" alt="GitHub contributions per day over the last six weeks as a mountain range, with totals for commits, pull requests, new repos and private work.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/mantantis/mantantis/karte/activity-still.webp">
+    <img src="https://raw.githubusercontent.com/mantantis/mantantis/karte/activity.webp" width="100%" alt="GitHub contributions per day over the last six weeks as a mountain range, with totals for commits, pull requests, new repos and private work.">
   </picture>
 </p>
 
